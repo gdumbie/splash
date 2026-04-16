@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumina — Kenali Dirimu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════ SPLASH SCREEN ═══════════════ -->
+  <div id="screen-splash" class="screen active">
+    <div class="splash-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="splash-content">
+      <div class="splash-icon">✦</div>
+      <h1 class="splash-title">Lumina</h1>
+      <p class="splash-tagline">Temukan cahaya dalam dirimu</p>
+      <p class="splash-sub">12 pertanyaan · ~3 menit</p>
+      <button class="btn-primary" id="btn-start">Mulai Perjalanan</button>
+    </div>
+    <p class="splash-footer">Dibuat dengan ♡ untuk jiwa yang penasaran</p>
+  </div>
+
+  <!-- ═══════════════ QUESTION SCREEN ═══════════════ -->
+  <div id="screen-question" class="screen">
+    <!-- Progress -->
+    <div class="progress-bar-container">
+      <div class="progress-bar-track">
+        <div class="progress-bar-fill" id="progress-fill"></div>
+      </div>
+      <span class="progress-label" id="progress-label">1 / 12</span>
+    </div>
+
+    <!-- Card -->
+    <div class="question-card" id="question-card">
+      <div class="q-number" id="q-number">01</div>
+      <h2 class="q-text" id="q-text"></h2>
+      <div class="q-options" id="q-options"></div>
+    </div>
+
+    <!-- Nav -->
+    <div class="q-nav">
+      <button class="btn-ghost" id="btn-back">← Kembali</button>
+      <button class="btn-primary btn-next hidden" id="btn-next">Lanjut →</button>
+    </div>
+  </div>
+
+  <!-- ═══════════════ RESULT SCREEN ═══════════════ -->
+  <div id="screen-result" class="screen">
+    <div class="result-bg">
+      <div class="orb orb-r1"></div>
+      <div class="orb orb-r2"></div>
+    </div>
+    <div class="result-content">
+      <div class="result-badge" id="result-badge">🌸</div>
+      <div class="result-type-label">Tipe Kepribadianmu</div>
+      <h2 class="result-title" id="result-title">The Dreamer</h2>
+      <p class="result-desc" id="result-desc"></p>
+
+      <div class="result-traits" id="result-traits"></div>
+
+      <div class="result-actions">
+        <button class="btn-primary" id="btn-share">✦ Bagikan Hasilmu</button>
+        <button class="btn-ghost btn-restart" id="btn-restart">Ulangi Quiz</button>
+      </div>
+
+      <div class="share-toast hidden" id="share-toast">Tautan disalin ke clipboard! 🎉</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
